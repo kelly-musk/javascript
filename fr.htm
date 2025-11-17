@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Counter</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+    }
+    .counter-container {
+      text-align: center;
+      background: white;
+      padding: 40px 60px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    }
+    .count {
+      font-size: 80px;
+      font-weight: bold;
+      margin: 0;
+      color: #333;
+    }
+    .buttons {
+      margin-top: 30px;
+    }
+    button {
+      font-size: 24px;
+      padding: 12px 30px;
+      margin: 0 10px;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      transition: all 0.3s;
+    }
+    .decrease { background: #ff6b6b; color: white; }
+    .reset { background: #feca57; color: white; }
+    .increase { background: #48dbfb; color: white; }
+    button:hover { transform: scale(1.1); }
+  </style>
+</head>
+<body>
+
+  <div class="counter-container">
+    <h1>Counter</h1>
+    <div class="count" id="count">0</div>
+    <div class="buttons">
+      <button class="decrease">-</button>
+      <button class="reset" >Reset</button>
+      <button class="increase" >+</button>
+    </div>
+  </div>
+
+  <script src="/ex.js"></script>
+
+</body>
+</html>
